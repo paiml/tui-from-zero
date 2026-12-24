@@ -12,7 +12,7 @@
 [![pv contracts](https://img.shields.io/badge/pv%20contracts-3%20valid-brightgreen.svg)](contracts/)
 
 Companion repository for the **TUI from Zero** Coursera course — a planned addition to the
-[Rust for Data Engineering](https://www.coursera.org/specializations/rust-for-data-engineering)
+[Rust for Data Engineering](https://www.coursera.org/specializations/rust)
 specialization (slot TBD; see [`docs/tui-from-zero-design.md`](../course-studio/docs/tui-from-zero-design.md)
 in the `course-studio` repo for the in-progress curriculum spec).
 
